@@ -18,7 +18,7 @@ In de eerste week wilde ik een hamburgermenu animatie maken. Ik liep eerst tegen
 		}
 	};
 ```
-
+In eerste instantie heeft de active variable de waarde false. Zodra je op de div met class container klikt wordt de `toggleMenu` function aangeroepen. In toggleMenu wordt gekeken naar de waarde van de active variable. Als active true is wordt het menu opengeklapt en krijgt de text variable de property `hidden`. Als Active false is verandert `open` naar false en wordt het menu weer dichtgeklapt.
 
 ```
 	<section>
@@ -31,10 +31,14 @@ In de eerste week wilde ik een hamburgermenu animatie maken. Ik liep eerst tegen
 		<p bind:this={text}>Menu</p>
 	</section>
 ```
-
+De active class van de eerste span element.
 ```
 span:nth-child(1).active {
 		transform: translateY(18px) rotate(45deg);
 		transform-origin: center;
 	}
 ```
+
+## Feedback
+
+Vrijdag heb ik feedback gevraagd aan eerstejaarsstudenten over mijn hamburgermenu animatie. Ik heb als feedback gekregen om de 
