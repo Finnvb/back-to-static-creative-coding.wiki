@@ -31,3 +31,10 @@ In de eerste week wilde ik een hamburgermenu animatie maken. Ik liep eerst tegen
 		<p bind:this={text}>Menu</p>
 	</section>
 ```
+
+```
+span:nth-child(1).active {
+		transform: translateY(18px) rotate(45deg);
+		transform-origin: center;
+	}
+```
