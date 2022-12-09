@@ -18,3 +18,16 @@ In de eerste week wilde ik een hamburgermenu animatie maken. Ik liep eerst tegen
 		}
 	};
 ```
+
+
+```
+	<section>
+		<div class="container" on:click={toggleMenu}>
+			<span class:active />
+			<span class:active />
+			<span class:active />
+		</div>
+
+		<p bind:this={text}>Menu</p>
+	</section>
+```
