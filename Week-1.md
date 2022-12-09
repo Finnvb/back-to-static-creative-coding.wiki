@@ -41,4 +41,4 @@ span:nth-child(1).active {
 
 ## Feedback
 
-Vrijdag heb ik feedback gevraagd aan eerstejaarsstudenten over mijn hamburgermenu animatie. Ik heb als feedback gekregen om de 
+Vrijdag heb ik feedback gevraagd aan eerstejaarsstudenten over mijn hamburgermenu animatie. Ik heb als feedback gekregen om de animatie sneller te laten verlopen. De gehele animatie heeft nu een duration van 1 seconde. Ik heb dit veranderd naar 0.5s. Ook heb ik als feedback gekregen om meer witruimte te plaatsen tussen de links zodat er minder witruimte is onder en bovenin het menu.
