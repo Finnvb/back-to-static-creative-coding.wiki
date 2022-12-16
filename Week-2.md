@@ -1,1 +1,2 @@
-.
+## Feedback
+Vrijdag hebben we weer een design review gehouden. ik heb als feedback gekregen om een overlay effect toe te voegen aan de achtergrond image zodra je op een link hovert zodat de story image meer focus krijgt.
