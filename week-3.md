@@ -1,4 +1,4 @@
-# On scroll animation
+## On scroll animation 📜
 
 In week 3 heb ik in de les alle creative coding concept ideeën in een roullete gezet. Bij mij kwam 'on scroll animation' uit de roullete wheel. Zodra je omhoog of omlaag scrolt moet er een animatie te zien zijn. 
 
